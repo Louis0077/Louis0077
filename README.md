@@ -5,7 +5,7 @@ Junior software developer from Greece. I build web apps with PHP and MySQL and d
 **Projects**
 
 - **[Liakos Movies](https://github.com/Louis0077/liakosmovies)**: a movie catalogue in PHP and MySQL with admin sign-in, search, poster uploads and secure forms (prepared statements, password hashing, CSRF tokens). Runs locally with one Docker command.
-- **[Warehouse Management System]([https://github.com/Louis0077/Hangman](https://github.com/Louis0077/warehouse-management-backend))**: A full-stack application built with Java 21, Spring Boot, PostgreSQL, Redis and Docker. Features product and inventory management, order processing, role-based access control, concurrency-safe stock updates, REST APIs and automated testing.
+- **[Warehouse Management System](https://github.com/Louis0077/warehouse-management-backend))**: A full-stack application built with Java 21, Spring Boot, PostgreSQL, Redis and Docker. Features product and inventory management, order processing, role-based access control, concurrency-safe stock updates, REST APIs and automated testing.
 
 **Tech I use**
 
